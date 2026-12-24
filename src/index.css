@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #182a20;
+  background: #f4f8f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --green-950: #153b25;
+  --green-900: #205333;
+  --green-800: #286a40;
+  --green-700: #368650;
+  --green-600: #49a566;
+  --green-100: #e7f5e9;
+  --green-50: #f2faf3;
+
+  --text-main: #1c3023;
+  --text-muted: #819087;
+  --surface: #ffffff;
+  --border: #e6eee7;
+  --shadow-soft: 0 8px 28px rgba(31, 72, 42, .055);
+  --shadow-hover: 0 18px 42px rgba(31, 72, 42, .12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 85% 5%, rgba(115, 185, 125, .10), transparent 35%),
+    radial-gradient(ellipse at 0% 85%, rgba(160, 210, 160, .08), transparent 35%),
+    #f4f8f4;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(73, 165, 102, .28);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #cdebd2;
+  color: #17452a;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5d8c8;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #91b99a;
+}
